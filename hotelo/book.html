@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotelo - Book</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Hotelo</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <section class="booking">
+    <h2>Book a Room</h2>
+    <form action="backend/bookRoom.php" method="POST">
+      <input name="name" type="text" placeholder="Your Name" required />
+      <input name="email" type="email" placeholder="Your Email" required />
+      <select name="roomType" required>
+        <option value="">Select Room</option>
+        <option value="Deluxe">Deluxe Room</option>
+        <option value="Standard">Standard Room</option>
+      </select>
+      <input name="checkin" type="date" required />
+      <input name="checkout" type="date" required />
+      <label>Payment Method:</label><br/>
+      <input type="radio" name="payment" value="UPI" required /> UPI
+      <input type="radio" name="payment" value="Card" required /> Card
+      <input type="radio" name="payment" value="Pay at Hotel" required /> Pay at Hotel
+      <button type="submit">Book Now</button>
+    </form>
+  </section>
+  <footer>
+    <p>&copy; 2025 Hotelo</p>
+  </footer>
+</body>
+</html>
